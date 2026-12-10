@@ -1,11 +1,11 @@
 package cz.acrobits.demophone.android.services
 
 import android.content.Context
+import cz.acrobits.libsoftphone.Preferences
 import cz.acrobits.libsoftphone.SDK
-import cz.acrobits.preferences.VideoPreferences
 
 // Make sure you inherit from VideoPreferences when you want to use video features
-class DemoPreferences(private val context: Context) : VideoPreferences()
+class DemoPreferences(private val context: Context) : Preferences()
 {
     override fun overrideDefaults()
     {

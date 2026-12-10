@@ -17,8 +17,7 @@ google-gms = "4.4.3"
 glide = "4.15.1"
 
 [libraries]
-libsoftphone-novideo = { module = "cz.acrobits:libsoftphone", version.ref = "libsoftphone" }
-libsoftphone-video = { module = "cz.acrobits:libsoftphone.video", version.ref = "libsoftphone" }
+libsoftphone = { module = "cz.acrobits:libsoftphone", version.ref = "libsoftphone" }
 libsoftphone-assets = { module = "cz.acrobits:libsoftphone.assets", version.ref = "libsoftphone" }
 
 androidx-core = { module = "androidx.core:core", version.ref = "androidx-core" }

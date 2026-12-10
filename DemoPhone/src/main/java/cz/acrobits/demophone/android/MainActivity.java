@@ -48,7 +48,6 @@ import cz.acrobits.commons.util.CollectionUtil;
 import cz.acrobits.demophone.android.services.DemoServices;
 import cz.acrobits.libsoftphone.Instance;
 import cz.acrobits.libsoftphone.SDK;
-import cz.acrobits.libsoftphone.VideoInstance;
 import cz.acrobits.libsoftphone.contacts.ContactSourceType;
 import cz.acrobits.libsoftphone.data.AssetRequest;
 import cz.acrobits.libsoftphone.data.Call;
@@ -413,11 +412,11 @@ public class MainActivity
         switch (v.getId())
         {
             case R.id.camera:
-                for (CameraInfo info : VideoInstance.enumerateCameras())
+                for (CameraInfo info : Instance.Video.enumerateCameras())
                 {
-                    if (!info.equals(VideoInstance.getCurrentCamera()))
+                    if (!info.equals(Instance.Video.getCurrentCamera()))
                     {
-                        VideoInstance.switchCamera(info.id);
+                        Instance.Video.switchCamera(info.id);
                         break;
                     }
                 }

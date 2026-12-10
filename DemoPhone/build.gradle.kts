@@ -57,13 +57,8 @@ dependencies {
     // Required by all versions of LibSoftphone
     coreLibraryDesugaring(libs.androidx.desugaring)
 
-    // Choose which Softphone library to include:
-
-    // For non-video calls
-    // implementation(libs.libsoftphone.novideo)
-
-    // For video calls
-    implementation(libs.libsoftphone.video)
+    // LibSoftphone
+    implementation(libs.libsoftphone)
 
     // AssetRequest support
     implementation(libs.libsoftphone.assets)
